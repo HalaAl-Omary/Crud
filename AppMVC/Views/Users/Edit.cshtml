@@ -1,0 +1,24 @@
+﻿@Model User
+<p>Edit User</p>
+<form method="post" action="/Users/Update">
+    <input type="hidden" value="@Model.Id" name="Id" />
+    <div>
+        <label>Name</label>
+        <input type="text" name="Name" value="@Model.Name" class="form-control" />
+    </div>
+
+    <div>
+        <label>Age</label>
+        <input type="number" name="Age" value="@Model.Age" class="form-control" />
+    </div>
+
+    <div>
+        <label>Email</label>
+        <input type="email" name="Email" value="@Model.Email" class="form-control" />
+    </div>
+    <div>
+        <label>Score</label>
+        <input type="number" name="Score" value="@Model.Score" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-outline-primary">Update</button>
+</form>

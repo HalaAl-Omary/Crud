@@ -1,0 +1,29 @@
+﻿@model User
+@section MainHeading{
+    create
+}
+<form method="post" asp-controller="Users" asp-action="Store">
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+        <span class="text-danger" asp-validation-for="Name"></span>
+    </div>
+
+    <div>
+        <label asp-for="Age">Age</label>
+        <input asp-for="Age" class="form-control" />
+        <span class="text-danger" asp-validation-for="Age"></span>
+    </div>
+
+    <div>
+        <label asp-for="Email">Email</label>
+        <input asp-for ="Email" class="form-control" />
+        <span class="text-danger" asp-validation-for="Email"></span>
+    </div>
+    <div>
+        <label asp-for="Score">Score</label>
+        <input asp-for="Score" class="form-control" />
+        <span class="text-danger" asp-validation-for="Score"></span>
+    </div>
+    <button type="submit" class="btn btn-outline-primary">Add</button>
+</form>

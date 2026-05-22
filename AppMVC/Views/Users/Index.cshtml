@@ -1,0 +1,15 @@
+﻿@model List<User>
+<h1>All User</h1>
+<a href="/Users/Create" class="btn btn-primary"> create </a>
+@if(!Model.Any())
+{
+    <h2>no user found</h2>
+}else{
+@foreach(var user in Model)
+{
+    <h2>Name : @user.Name</h2>
+    <a href="/Users/Details/@user.Id" class="btn btn-secondary"> details</a>
+    <a href="/Users/Edit/@user.Id" class="btn btn-secondary"> edit</a>
+        <a href="/Users/Delete/@user.Id" class="btn btn-danger"> delete</a>
+}
+}
